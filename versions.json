@@ -2,11 +2,11 @@
  "jeux": [
   {
    "id": "gobelin-de-bureau",
-   "version": "0.9.3",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.3/gobelin-de-bureau-0.9.3.zip",
-   "sha256": "1bafc2bf8f9c280c67e6f726c3e4987bdd5f34fb750abfe66e87cb8b1dbb308c",
-   "fr": "Ta tour ne prend plus la souris qu'au rez-de-chaussée : elle ne gêne plus quand tu travailles. Si tu es d'accord, le jeu envoie un résumé de tes essais pour aider à le corriger.",
-   "en": "Your tower now only catches the mouse on the ground floor, so it stays out of your way while you work. If you agree, the game sends a summary of your testing to help fix it."
+   "version": "0.9.4",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.4/gobelin-de-bureau-0.9.4.zip",
+   "sha256": "73ef7351ce487888b89cf23440d34c04a09c2965458639ce48952da867dcecf6",
+   "fr": "Les mises à jour se voient mieux : la bulle et le bouton sont dorés et clignotent doucement, et un clic sur la bulle ouvre la bonne page.",
+   "en": "Updates are easier to spot: the bubble and the button are gold and blink softly, and clicking the bubble opens the right page."
   },
   {
    "id": "gobelin-de-menage",
