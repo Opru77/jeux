@@ -7,6 +7,14 @@
    "sha256": "f8f8529100e458a9f613caf6a0b290156cb6901df1b80113befe217e719fc691",
    "fr": "De petits bruits, des infobulles partout, ta tour plus facile à ouvrir, des conseils pour débuter et les mises à jour automatiques.",
    "en": "Small sounds, tooltips everywhere, your tower easier to open, tips for new players and automatic updates."
+  },
+  {
+   "id": "gobelin-de-menage",
+   "version": "0.6.1",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-menage-0.6.1/gobelin-de-menage-0.6.1.zip",
+   "sha256": "8ec098ec4233e44752b0dde18d042779e006aa5161e527833cc7eb2bc418c01c",
+   "fr": "Première version avec les mises à jour automatiques.",
+   "en": "First version with automatic updates."
   }
  ]
 }
