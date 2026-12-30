@@ -18,11 +18,11 @@
   },
   {
    "id": "gobelin-marchand",
-   "version": "0.4.6",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.4.6/gobelin-marchand-0.4.6.zip",
-   "sha256": "471b43c72db34408ba6f2ac02331b9b401d9a4e684f739bde9c8c00038bac824",
-   "fr": "Une question à la première ouverture : veux-tu envoyer des mesures d'essai à l'auteur ? Sans ton accord, rien ne part. Les mises à jour arrivent d'une nouvelle adresse.",
-   "en": "One question on first launch: may the game send playtest data to its author? Without your say-so, nothing leaves. Updates now come from a new address."
+   "version": "0.4.7",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.4.7/gobelin-marchand-0.4.7.zip",
+   "sha256": "5829b477c0d620e7def461447e95889d4c4d502c89f86b16a26699c8059025d8",
+   "fr": "Le jeu se joue aussi dans un navigateur, sur Mac, Windows ou Linux. C'est exactement le même gobelin, sans rien installer.",
+   "en": "The game now runs in a web browser too, on Mac, Windows or Linux. Same goblin, same bad deals, nothing to install."
   }
  ]
 }
