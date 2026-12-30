@@ -10,11 +10,11 @@
   },
   {
    "id": "gobelin-de-menage",
-   "version": "0.6.2",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-menage-0.6.2/gobelin-de-menage-0.6.2.zip",
-   "sha256": "43343c9168fe5696b25227b1058e3a4b427f1f6217fcef814ad064b7a8e5e051",
-   "fr": "Le jeu se joue aussi dans le navigateur, sur Mac comme sur Windows, sans rien installer. Avec l'accord du testeur, un résumé de ses essais aide à corriger le jeu.",
-   "en": "The game now also runs in the browser, on Mac and Windows, with nothing to install. If the tester agrees, a summary of their session helps improve the game."
+   "version": "0.7.0",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-menage-0.7.0/gobelin-de-menage-0.7.0.zip",
+   "sha256": "0d743f67a4d0aaf66c300a9282e0d3f1592daf8e705c8375dd1c06af0082729b",
+   "fr": "Vingt clins d’œil relient le jeu aux deux autres gobelins : huit objets à trouver, des lettres et des répliques. Une salle déjà commencée reste comme elle était.",
+   "en": "Twenty nods link the game to the other two goblins: eight objects to find, letters and lines. A room you already started stays as it was."
   },
   {
    "id": "gobelin-marchand",
