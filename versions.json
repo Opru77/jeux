@@ -1,0 +1,12 @@
+{
+ "jeux": [
+  {
+   "id": "gobelin-de-bureau",
+   "version": "0.9.2",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.2/gobelin-de-bureau-0.9.2.zip",
+   "sha256": "f8f8529100e458a9f613caf6a0b290156cb6901df1b80113befe217e719fc691",
+   "fr": "De petits bruits, des infobulles partout, ta tour plus facile à ouvrir, des conseils pour débuter et les mises à jour automatiques.",
+   "en": "Small sounds, tooltips everywhere, your tower easier to open, tips for new players and automatic updates."
+  }
+ ]
+}
