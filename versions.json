@@ -2,11 +2,11 @@
  "jeux": [
   {
    "id": "gobelin-de-bureau",
-   "version": "0.9.4",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.4/gobelin-de-bureau-0.9.4.zip",
-   "sha256": "73ef7351ce487888b89cf23440d34c04a09c2965458639ce48952da867dcecf6",
-   "fr": "Les mises à jour se voient mieux : la bulle et le bouton sont dorés et clignotent doucement, et un clic sur la bulle ouvre la bonne page.",
-   "en": "Updates are easier to spot: the bubble and the button are gold and blink softly, and clicking the bubble opens the right page."
+   "version": "0.9.5",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.5/gobelin-de-bureau-0.9.5.zip",
+   "sha256": "2a7a8e8a05ad830c6df84ffdcce666dfb688ecbc662d5c647a5dc809c5fa90c0",
+   "fr": "La pêche devient un mini-jeu : lance la ligne, attends que le flotteur plonge, puis garde l’aiguille dans le vert. 42 espèces à trouver, des détritus, des objets tombés dans l’étang, un carnet avec tes records, six accessoires à acheter et neuf succès de plus. Le gobelin pêche toujours seul si tu as mieux à faire.",
+   "en": "Fishing is now a mini-game: cast the line, wait for the float to go under, then keep the needle in the green. 42 species to find, junk, things that fell into the pond, a log with your records, six pieces of gear to buy and nine more achievements. The goblin still fishes on his own if you have better things to do."
   },
   {
    "id": "gobelin-de-menage",
