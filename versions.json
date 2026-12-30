@@ -18,11 +18,11 @@
   },
   {
    "id": "gobelin-marchand",
-   "version": "0.4.7",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.4.7/gobelin-marchand-0.4.7.zip",
-   "sha256": "5829b477c0d620e7def461447e95889d4c4d502c89f86b16a26699c8059025d8",
-   "fr": "Le jeu se joue aussi dans un navigateur, sur Mac, Windows ou Linux. C'est exactement le même gobelin, sans rien installer.",
-   "en": "The game now runs in a web browser too, on Mac, Windows or Linux. Same goblin, same bad deals, nothing to install."
+   "version": "0.4.8",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.4.8/gobelin-marchand-0.4.8.zip",
+   "sha256": "d4b17d9315492e0b010ff9575cb24a1a0889abf79c1eb78399fc81056f7c8a6d",
+   "fr": "Cinq nouvelles lettres au courrier. La famille écrit. Elle a des choses à dire sur le balai.",
+   "en": "Five new letters in the mail. The family has written. They have views on the broom."
   }
  ]
 }
