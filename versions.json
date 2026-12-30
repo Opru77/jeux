@@ -10,11 +10,11 @@
   },
   {
    "id": "gobelin-de-menage",
-   "version": "0.6.1",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-menage-0.6.1/gobelin-de-menage-0.6.1.zip",
-   "sha256": "8ec098ec4233e44752b0dde18d042779e006aa5161e527833cc7eb2bc418c01c",
-   "fr": "Première version avec les mises à jour automatiques.",
-   "en": "First version with automatic updates."
+   "version": "0.6.2",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-menage-0.6.2/gobelin-de-menage-0.6.2.zip",
+   "sha256": "43343c9168fe5696b25227b1058e3a4b427f1f6217fcef814ad064b7a8e5e051",
+   "fr": "Le jeu se joue aussi dans le navigateur, sur Mac comme sur Windows, sans rien installer. Avec l'accord du testeur, un résumé de ses essais aide à corriger le jeu.",
+   "en": "The game now also runs in the browser, on Mac and Windows, with nothing to install. If the tester agrees, a summary of their session helps improve the game."
   },
   {
    "id": "gobelin-marchand",
