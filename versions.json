@@ -15,6 +15,14 @@
    "sha256": "8ec098ec4233e44752b0dde18d042779e006aa5161e527833cc7eb2bc418c01c",
    "fr": "Première version avec les mises à jour automatiques.",
    "en": "First version with automatic updates."
+  },
+  {
+   "id": "gobelin-marchand",
+   "version": "0.4.5",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.4.5/gobelin-marchand-0.4.5.zip",
+   "sha256": "7a9087ecd22b32dd4a1bbca12995bfb490fb7e8c4c4f96dbf1a6566f1cbf5068",
+   "fr": "Le jeu propose lui-même ses mises à jour, sur l'écran de titre.",
+   "en": "The game now offers its own updates, on the title screen."
   }
  ]
 }
