@@ -18,11 +18,11 @@
   },
   {
    "id": "gobelin-marchand",
-   "version": "0.4.5",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.4.5/gobelin-marchand-0.4.5.zip",
-   "sha256": "7a9087ecd22b32dd4a1bbca12995bfb490fb7e8c4c4f96dbf1a6566f1cbf5068",
-   "fr": "Le jeu propose lui-même ses mises à jour, sur l'écran de titre.",
-   "en": "The game now offers its own updates, on the title screen."
+   "version": "0.4.6",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.4.6/gobelin-marchand-0.4.6.zip",
+   "sha256": "471b43c72db34408ba6f2ac02331b9b401d9a4e684f739bde9c8c00038bac824",
+   "fr": "Une question à la première ouverture : veux-tu envoyer des mesures d'essai à l'auteur ? Sans ton accord, rien ne part. Les mises à jour arrivent d'une nouvelle adresse.",
+   "en": "One question on first launch: may the game send playtest data to its author? Without your say-so, nothing leaves. Updates now come from a new address."
   }
  ]
 }
