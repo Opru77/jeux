@@ -2,11 +2,11 @@
  "jeux": [
   {
    "id": "gobelin-de-bureau",
-   "version": "0.9.6",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.6/gobelin-de-bureau-0.9.6.zip",
-   "sha256": "938a3c07a0aa00dd41661e1e177999ad3965b53a874e895fd13fd12cc9636b57",
-   "fr": "Une pêche qui change selon l'endroit et l'appât, deux trolls aventuriers, un cimetière avec son chat noir, un écran de veille. Et les morts laissent leurs affaires : le gobelin vient les ramasser.",
-   "en": "Fishing that changes with the spot and the bait, two troll adventurers, a graveyard with its black cat, and a screensaver. The dead now drop their belongings, and the goblin comes to collect."
+   "version": "0.9.7",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.7/gobelin-de-bureau-0.9.7.zip",
+   "sha256": "60e1bec5e44c823b6cd245db4b0d8275a1b270d484446fc72f32aed1e0106809",
+   "fr": "Celui qui achète un arc tire enfin de loin, et le monstre doit traverser la salle pour lui répondre. Le gobelin a une nouvelle voix, plus petite. La princesse regarde celui qui arrive chez elle. L’écran de veille n’est plus coupé par Windows quand il commence.",
+   "en": "Anyone who buys a bow now shoots from a distance, and the monster has to cross the room to complain. The goblin has a new, smaller voice. The princess looks at whoever turns up. The screensaver no longer starts just as Windows turns the screen off."
   },
   {
    "id": "gobelin-de-menage",
