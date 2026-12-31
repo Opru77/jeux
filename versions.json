@@ -2,11 +2,11 @@
  "jeux": [
   {
    "id": "gobelin-de-bureau",
-   "version": "0.9.8",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.8/gobelin-de-bureau-0.9.8.zip",
-   "sha256": "e1f4c021015020a8e9b1ad95c7a3c3852c964b96e003f6236affe5defd9b244d",
-   "fr": "On entend les artisans travailler, la chapelle a un autel, la princesse recule devant les trolls, et le jeu ne grossit plus en mémoire.",
-   "en": "You can hear the builders at work, the chapel has an altar, the princess steps back from trolls, and the game no longer eats more and more memory."
+   "version": "0.9.9",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.9/gobelin-de-bureau-0.9.9.zip",
+   "sha256": "26dd996453c5664b07a54e0b3bd9cee8868fbf696fdc1918c3be896914b0f138",
+   "fr": "Le jeu s'appelle maintenant « Princess Not Included ». Douze langues. Le village vit : moulin, poules, pigeons, enfant au cerceau. Les gardes et les paysans embauchés s'occupent, une carrière ouvre, les combats sont plus variés. Les deux premières heures avancent plus vite. À chaque nouvelle partie, un autre village : montagne, désert ou marais. Tes parties sont gardées.",
+   "en": "The game is now called Princess Not Included everywhere. Twelve languages. The village is alive: windmill, hens, pigeons, a child with a hoop. Hired guards and peasants keep busy, a quarry opens, and fights are more varied. The first two hours move faster. Each new game starts in a different village: mountains, desert or marshes. Your saves are kept."
   },
   {
    "id": "gobelin-de-menage",
