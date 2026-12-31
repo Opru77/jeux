@@ -2,11 +2,11 @@
  "jeux": [
   {
    "id": "gobelin-de-bureau",
-   "version": "0.9.7",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.7/gobelin-de-bureau-0.9.7.zip",
-   "sha256": "60e1bec5e44c823b6cd245db4b0d8275a1b270d484446fc72f32aed1e0106809",
-   "fr": "Celui qui achète un arc tire enfin de loin, et le monstre doit traverser la salle pour lui répondre. Le gobelin a une nouvelle voix, plus petite. La princesse regarde celui qui arrive chez elle. L’écran de veille n’est plus coupé par Windows quand il commence.",
-   "en": "Anyone who buys a bow now shoots from a distance, and the monster has to cross the room to complain. The goblin has a new, smaller voice. The princess looks at whoever turns up. The screensaver no longer starts just as Windows turns the screen off."
+   "version": "0.9.8",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.8/gobelin-de-bureau-0.9.8.zip",
+   "sha256": "e1f4c021015020a8e9b1ad95c7a3c3852c964b96e003f6236affe5defd9b244d",
+   "fr": "On entend les artisans travailler, la chapelle a un autel, la princesse recule devant les trolls, et le jeu ne grossit plus en mémoire.",
+   "en": "You can hear the builders at work, the chapel has an altar, the princess steps back from trolls, and the game no longer eats more and more memory."
   },
   {
    "id": "gobelin-de-menage",
