@@ -2,11 +2,11 @@
  "jeux": [
   {
    "id": "gobelin-de-bureau",
-   "version": "0.9.10",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.10/gobelin-de-bureau-0.9.10.zip",
-   "sha256": "35856a7c7ebc467f728a1519eefc9eb80fcbcd1804236150b088995fe4a71890",
-   "fr": "Les pierres s'achètent, et les paysans en rapportent deux fois plus. Quand tout est bâti, le jeu te propose de déménager. Ou de rester. Des pillards attaquent, et les gardes ont enfin une raison d'être là. Le gobelin a retrouvé sa taille de gobelin : il lui faut une caisse pour voir ses clients. Un médaillon doré prévient des mises à jour. Tes parties sont conservées.",
-   "en": "Stones are now for sale, and the peasants bring back twice as many. Once everything is built, the game suggests moving on. Or staying put. Raiders attack, so the guards finally have a reason to be there. The goblin is goblin-sized again: he needs a crate to see his customers. A golden medallion tells you when an update is out. Your saves carry over."
+   "version": "0.9.11",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.11/gobelin-de-bureau-0.9.11.zip",
+   "sha256": "0927cb9fb0f253ea601d57cc751f21d769786dcdea27c7570bf38ebbb8b2553b",
+   "fr": "Trois nouveaux styles : peinture sombre, gravure ancienne et maquette ; Ombres, Papier et Tout ronds prennent leur retraite. La rue vit : les clients comparent les étals selon ta réputation, les concurrents boudent, des passants regardent tout et n'achètent rien. Quand il pleut, il pleut. Les gardiens de la tour ont leurs petits malheurs. Et il paraît qu'un troll sait danser. Tes sauvegardes sont conservées.",
+   "en": "Three new styles: dark painting, old engraving and museum model. Shadow theatre, Paper cut-outs and All round have retired. The street is alive: customers weigh up the stalls based on your reputation, rivals sulk, and passers-by look at everything and buy nothing. When it rains, it actually rains. The tower's guardians have their little mishaps. And rumour has it a troll can dance. Your saves carry over."
   },
   {
    "id": "gobelin-de-menage",
