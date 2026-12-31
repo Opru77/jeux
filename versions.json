@@ -18,11 +18,11 @@
   },
   {
    "id": "gobelin-marchand",
-   "version": "0.4.8",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.4.8/gobelin-marchand-0.4.8.zip",
-   "sha256": "d4b17d9315492e0b010ff9575cb24a1a0889abf79c1eb78399fc81056f7c8a6d",
-   "fr": "Cinq nouvelles lettres au courrier. La famille écrit. Elle a des choses à dire sur le balai.",
-   "en": "Five new letters in the mail. The family has written. They have views on the broom."
+   "version": "0.4.9",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.4.9/gobelin-marchand-0.4.9.zip",
+   "sha256": "fa6dc7e2ef137b8d30540adbf71b1942498de5231ec201f566da0a99f97394f0",
+   "fr": "Page Confort dans le menu : texte plus grand sur ordinateur, secousses de l'écran à couper. Le jeu se joue aussi à la manette. Et le gobelin a enfin son portrait sur l'icône. Il a demandé un pourcentage.",
+   "en": "New Comfort page in the menu: larger text on computers, screen shake you can switch off. Gamepads work too. And the goblin finally got his face on the icon. He asked for royalties."
   }
  ]
 }
