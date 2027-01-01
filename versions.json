@@ -18,11 +18,11 @@
   },
   {
    "id": "gobelin-marchand",
-   "version": "0.5.0",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.5.0/gobelin-marchand-0.5.0.zip",
-   "sha256": "1d1143123db1da9671524c51e4db86f57a44fde8eae50a8a2a17bbc99d057fb6",
-   "fr": "Une mise à jour ne fait plus perdre ta saison. Les clients promis viennent vraiment. Plein écran ou fenêtre, et un affichage réparé sur tablette.",
-   "en": "Updates no longer eat your season. Customers you were promised now turn up. Full screen or window, and tablets finally fit."
+   "version": "0.6.0",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.6.0/gobelin-marchand-0.6.0.zip",
+   "sha256": "eace3eef850ed056ac442a5be21bd9c7294f640fc0158211d9cb2e6fc7398c43",
+   "fr": "Au début d’une saison, le gobelin emporte une chose du donjon : les objets trouvés, la caisse à outils, le livre d’or ou la pelle. Chacune change toute la saison. Une de plus à chaque saison finie. Le loyer disparaît : c’est l’orc de garde qu’on paie pour se taire. Tes parties en cours sont gardées.",
+   "en": "At the start of a season, the goblin takes one thing from the dungeon: the lost property box, the toolbox, the guest book or the shovel. Each one changes the whole season. One more with every season you finish. No more rent: you pay the orc guard to keep quiet. Your current game is safe."
   }
  ]
 }
