@@ -18,11 +18,11 @@
   },
   {
    "id": "gobelin-marchand",
-   "version": "0.4.9",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.4.9/gobelin-marchand-0.4.9.zip",
-   "sha256": "fa6dc7e2ef137b8d30540adbf71b1942498de5231ec201f566da0a99f97394f0",
-   "fr": "Page Confort dans le menu : texte plus grand sur ordinateur, secousses de l'écran à couper. Le jeu se joue aussi à la manette. Et le gobelin a enfin son portrait sur l'icône. Il a demandé un pourcentage.",
-   "en": "New Comfort page in the menu: larger text on computers, screen shake you can switch off. Gamepads work too. And the goblin finally got his face on the icon. He asked for royalties."
+   "version": "0.5.0",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.5.0/gobelin-marchand-0.5.0.zip",
+   "sha256": "1d1143123db1da9671524c51e4db86f57a44fde8eae50a8a2a17bbc99d057fb6",
+   "fr": "Une mise à jour ne fait plus perdre ta saison. Les clients promis viennent vraiment. Plein écran ou fenêtre, et un affichage réparé sur tablette.",
+   "en": "Updates no longer eat your season. Customers you were promised now turn up. Full screen or window, and tablets finally fit."
   }
  ]
 }
