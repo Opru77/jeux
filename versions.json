@@ -2,11 +2,11 @@
  "jeux": [
   {
    "id": "gobelin-de-bureau",
-   "version": "0.9.11",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.11/gobelin-de-bureau-0.9.11.zip",
-   "sha256": "0927cb9fb0f253ea601d57cc751f21d769786dcdea27c7570bf38ebbb8b2553b",
-   "fr": "Trois nouveaux styles : peinture sombre, gravure ancienne et maquette ; Ombres, Papier et Tout ronds prennent leur retraite. La rue vit : les clients comparent les étals selon ta réputation, les concurrents boudent, des passants regardent tout et n'achètent rien. Quand il pleut, il pleut. Les gardiens de la tour ont leurs petits malheurs. Et il paraît qu'un troll sait danser. Tes sauvegardes sont conservées.",
-   "en": "Three new styles: dark painting, old engraving and museum model. Shadow theatre, Paper cut-outs and All round have retired. The street is alive: customers weigh up the stalls based on your reputation, rivals sulk, and passers-by look at everything and buy nothing. When it rains, it actually rains. The tower's guardians have their little mishaps. And rumour has it a troll can dance. Your saves carry over."
+   "version": "0.9.12",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.12/gobelin-de-bureau-0.9.12.zip",
+   "sha256": "e53794e684b9fc5e2a55ea4fca3009e1df7f83dfa06b3bab2ef129594913f3a1",
+   "fr": "Le jeu s’entend enfin : la campagne change avec l’heure, la pluie et le pays, et chaque geste a son bruit, sans couvrir les autres. Chaque famille de sons a son curseur dans les réglages ; la foule est coupée au départ, pour ceux qui viennent ici chercher le calme. Six apprentis se disputent ton stand : un troll pataud, un squelette en stage, trois rats dans un manteau, un apprenti sorcier, une gargouille et un bébé dragon. Aucun n’est vraiment qualifié. Tes sauvegardes sont conservées.",
+   "en": "You can finally hear the place: the countryside changes with the time of day, the rain and the region, and every gesture has its own sound. Each family of sounds has a slider in the settings; the crowd starts muted, for anyone who came here for some peace. Six apprentices want your stall: a clumsy troll, a skeleton on work experience, three rats in a coat, a sorcerer's apprentice, a gargoyle and a baby dragon. None of them is really qualified. Your saves are kept."
   },
   {
    "id": "gobelin-de-menage",
