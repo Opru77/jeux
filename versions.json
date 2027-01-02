@@ -18,11 +18,11 @@
   },
   {
    "id": "gobelin-marchand",
-   "version": "0.6.0",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.6.0/gobelin-marchand-0.6.0.zip",
-   "sha256": "eace3eef850ed056ac442a5be21bd9c7294f640fc0158211d9cb2e6fc7398c43",
-   "fr": "Au début d’une saison, le gobelin emporte une chose du donjon : les objets trouvés, la caisse à outils, le livre d’or ou la pelle. Chacune change toute la saison. Une de plus à chaque saison finie. Le loyer disparaît : c’est l’orc de garde qu’on paie pour se taire. Tes parties en cours sont gardées.",
-   "en": "At the start of a season, the goblin takes one thing from the dungeon: the lost property box, the toolbox, the guest book or the shovel. Each one changes the whole season. One more with every season you finish. No more rent: you pay the orc guard to keep quiet. Your current game is safe."
+   "version": "0.6.1",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-marchand-0.6.1/gobelin-marchand-0.6.1.zip",
+   "sha256": "4ea0584f66fd0fc6c44ddf1a46116114fdfe931c3afaf6f092db53a2e6487650",
+   "fr": "Trois nouveaux conseils du gobelin : clients célèbres, contrats et file d'attente. Un garde endormi ne protège plus la nuit, les petits textes se lisent mieux, et huit défauts sont corrigés. Tes parties sont gardées.",
+   "en": "Three new tips from the goblin: famous customers, contracts and the queue. A sleeping guard no longer covers the night, small print is easier to read, and eight bugs are fixed. Your saves are kept."
   }
  ]
 }
