@@ -10,11 +10,11 @@
   },
   {
    "id": "gobelin-de-menage",
-   "version": "0.8.0",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-menage-0.8.0/gobelin-de-menage-0.8.0.zip",
-   "sha256": "2dd7b571dc62736551d3e835d77a313b1911ae73cfed0eb082981aa46706030f",
-   "fr": "Deux nouveaux outils, des patins de laine et un flacon de bulles. Dix petits mots du Maître, trois incidents de plus, et plusieurs corrections.",
-   "en": "Two new tools, woolly skates and a bottle of bubbles. Ten little notes from the Master, three more incidents, and several fixes."
+   "version": "0.8.1",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-menage-0.8.1/gobelin-de-menage-0.8.1.zip",
+   "sha256": "cc2ba5611329f4e16c8b7ba1ac236619da5cf13876c15b917e353bbaaa8f877d",
+   "fr": "Les monstres qui t'aident ne se perdent plus. Le jeu prévient s'il ne peut pas sauvegarder, demande avant d'envoyer l'équipe dans une salle commencée, et corrige plusieurs défauts.",
+   "en": "Monsters who help you no longer get lost. The game warns you if it cannot save, asks before sending the crew to a room you have started, and fixes several bugs."
   },
   {
    "id": "gobelin-marchand",
