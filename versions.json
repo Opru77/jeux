@@ -2,11 +2,11 @@
  "jeux": [
   {
    "id": "gobelin-de-bureau",
-   "version": "0.9.13",
-   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.13/gobelin-de-bureau-0.9.13.zip",
-   "sha256": "4f5ce31bdd3bf7d109ab77630db7e31cffe7da66b87616e0859248c0002bed61",
-   "fr": "Le style « Peinture sombre » a été repeint pour de bon : les deux tours, le village, l’étang, le cimetière, les aventuriers et même les poules. On le choisit dans les réglages. Côté son, on entend mieux les combats de la tour, le feu crépite moins fort, et la nuit a ses propres bruits. Les grillons ont été priés de baisser d’un ton. Tes sauvegardes sont conservées.",
-   "en": "The “Dark painting” style has been properly repainted: both towers, the village, the pond, the graveyard, the adventurers and even the hens. Pick it in the settings. You can now hear the fighting in the tower better, the fire crackles more quietly, and the night has sounds of its own. The crickets have been asked to keep it down. Your saves are safe."
+   "version": "0.9.14",
+   "url": "https://github.com/Opru77/jeux/releases/download/gobelin-de-bureau-0.9.14/gobelin-de-bureau-0.9.14.zip",
+   "sha256": "39a8090c341fd435fb62b1dd9a09f92170461046d995dab293c592910af173ab",
+   "fr": "« Peinture sombre » devient le style par défaut, et elle est terminée : montagnes, décors de pêche et petits objets sont peints à leur tour. Les paysans cachés derrière leurs pioches et leurs cannes sont de retour. Tu préfères les anciens dessins ? Ils restent dans les réglages.",
+   "en": "“Dark painting” is now the default style, and it is finished: mountains, fishing scenes and small objects are painted too. Peasants who were hidden behind their own pickaxes and fishing rods are back. Prefer the old drawings? They are still in the settings."
   },
   {
    "id": "gobelin-de-menage",
